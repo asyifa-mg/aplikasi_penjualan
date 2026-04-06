@@ -1,0 +1,19 @@
+/aplikasi-penjualan
+├── index.php
+├── /assets
+│   ├── /css
+│   ├── /js
+│   └── /img
+├── /includes
+│   ├── header.php
+│   ├── footer.php
+│   └── navbar.php
+├── /pages
+│   ├── dashboard.php
+│   ├── data_admin.php
+│   ├── data_pelanggan.php
+│   ├── data_barang.php
+│   ├── data_penjualan.php
+│   └── laporan.php
+└── /config
+    └── koneksi.php

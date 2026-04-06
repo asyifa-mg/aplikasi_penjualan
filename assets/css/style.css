@@ -1,0 +1,31 @@
+.sidebar {
+  min-height: 100vh;
+  background-color: #1a1a2e;
+  color: #fff;
+  padding: 15px;
+}
+
+.sidebar h4 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar .nav-link {
+  display: block;
+  padding: 10px;
+  color: #ccc;
+  text-decoration: none;
+  border-radius: 4px;
+  margin-bottom: 5px;
+}
+
+.sidebar .nav-link.active {
+  background: linear-gradient(135deg, #4A8BDF, #A0006D);
+  color: #fff;
+  font-weight: bold;
+}
+
+.sidebar .nav-link:hover {
+  background-color: #A0006D;
+  color: #fff;
+}
